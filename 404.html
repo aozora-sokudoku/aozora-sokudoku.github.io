@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青空速読</title>
+<meta name="robots" content="noindex">
+<meta name="apple-itunes-app" content="app-id=6817681721">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="stylesheet" href="/assets/work.css">
+<script src="/assets/work.js" defer></script>
+</head>
+<body>
+<main>
+<header class="work">
+<div>
+<h1 id="heading" data-en="This page isn't available">このページはありません</h1>
+<p class="meta" id="work-note" hidden data-en="This work doesn't have a page on this site, but you can open it in the app.">この作品のページはサイトにありませんが、アプリで開けます。</p>
+</div>
+</header>
+<nav class="actions">
+<a class="button primary" id="open" href="aozorarsvp://" hidden data-en="Open in the app">アプリで開く</a>
+<a class="button" href="https://apps.apple.com/app/apple-store/id6817681721?mt=8&pt=129069314&ct=share" data-en="Get it on the App Store">App Store で入手</a>
+</nav>
+<p class="note" id="install-note" hidden data-en="After installing the app, come back to this page and tap “Open in the app” to open this work.">アプリを入れたあとは、このページに戻って「アプリで開く」を押すと、この作品が開きます。</p>
+<footer><a href="/w/" data-en="All works">作品一覧</a> · <a href="/" data-en="Aozora RSVP">青空速読</a></footer>
+</main>
+<script>
+// 共有された作品のページが無いときは、URL の作品 ID でアプリの作品詳細を開けるようにする
+(() => {
+  const match = location.pathname.match(/\/w\/(\d{6})\/?/);
+  if (!match) return;
+  document.getElementById("open").href = `aozorarsvp://work/${match[1]}`;
+  for (const id of ["open", "work-note", "install-note"]) document.getElementById(id).hidden = false;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["59M4UQ4A9L.com.yyyamazaki.aozorarsvp"],
+        "components": [
+          { "/": "/w/??????/*", "comment": "作品ページ" },
+          { "/": "/w/??????" }
+        ]
+      }
+    ]
+  }
+}
