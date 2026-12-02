@@ -20,3 +20,15 @@ iPhone アプリ「青空速読」のサポートページとプライバシー�
 # アプリのリポジトリで
 scripts/work_pages/build.sh ~/work/aozora-sokudoku.github.io
 ```
+
+## 学習者向けの読書リスト
+
+`learners/index.html`（英語）と、その数値の元データ `tools/learner_reading_list.json` は、`tools/learner_reading_list.py` が書き出す。手で直さず、スクリプトを直して書き出し直す。作品の選び方と難しさの段の規則は、ページの「How the levels work」に書いている。本文と常用漢字の一覧（KANJIDIC2）は `--cache` のフォルダに保存し、2 回目からはダウンロードしない。
+
+```bash
+# アプリのリポジトリの release/1.0.6 から Discovery.json と WorkLengths.json を取り出してから
+python3 -I tools/learner_reading_list.py \
+  --catalog ~/work/aozora-rsvp/build/media-seed/list_person_all_extended_utf8.csv \
+  --discovery /tmp/discovery.json --lengths /tmp/worklengths.json \
+  --cache /tmp/aozora-cache --site .
+```

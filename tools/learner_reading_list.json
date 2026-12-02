@@ -1,0 +1,2745 @@
+{
+ "kanjidic_date": "2026-12-02",
+ "chars_per_minute": 300,
+ "thresholds": {
+  "kanji_pct": 30.0,
+  "non_joyo_pct": 6.0,
+  "sentence_len": 40.0
+ },
+ "modern_medians": {
+  "kanji_pct": 30.1,
+  "non_joyo_pct": 5.6,
+  "sentence_len": 32.9
+ },
+ "works": [
+  {
+   "id": "005016",
+   "title": "源氏物語",
+   "title_reading": "げんじものがたり",
+   "subtitle": "01 桐壺",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000052/card5016.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "紫式部",
+     "romaji": "Murasaki shikibu",
+     "died": ""
+    },
+    {
+     "role": "翻訳者",
+     "name": "与謝野晶子",
+     "romaji": "Yosano Akiko",
+     "died": "1942-05-29"
+    }
+   ],
+   "chars": 15541,
+   "minutes": 52,
+   "kanji_pct": 29.5,
+   "non_joyo_pct": 2.6,
+   "sentence_len": 52.0,
+   "app_length": 15556,
+   "signs": [
+    "sentence"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000127",
+   "title": "羅生門",
+   "title_reading": "らしょうもん",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card127.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 5682,
+   "minutes": 19,
+   "kanji_pct": 31.5,
+   "non_joyo_pct": 9.0,
+   "sentence_len": 37.1,
+   "app_length": 5690,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000301",
+   "title": "人間失格",
+   "title_reading": "にんげんしっかく",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000035/card301.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太宰治",
+     "romaji": "Dazai Osamu",
+     "died": "1948-06-13"
+    }
+   ],
+   "chars": 72495,
+   "minutes": 242,
+   "kanji_pct": 28.4,
+   "non_joyo_pct": 2.9,
+   "sentence_len": 44.0,
+   "app_length": 72502,
+   "signs": [
+    "sentence"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000789",
+   "title": "吾輩は猫である",
+   "title_reading": "わがはいはねこである",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card789.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 318351,
+   "minutes": 1061,
+   "kanji_pct": 33.2,
+   "non_joyo_pct": 6.5,
+   "sentence_len": 34.8,
+   "app_length": 318365,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000975",
+   "title": "方丈記",
+   "title_reading": "ほうじょうき",
+   "subtitle": "",
+   "ndc": "NDC 914",
+   "orthography": "旧字旧仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000196/card975.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "鴨長明",
+     "romaji": "Kamo Chomei",
+     "died": "1216"
+    }
+   ],
+   "chars": 9370,
+   "minutes": 31,
+   "kanji_pct": 21.3,
+   "non_joyo_pct": 13.2,
+   "sentence_len": 32.8,
+   "app_length": 9376,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 4
+  },
+  {
+   "id": "000773",
+   "title": "こころ",
+   "title_reading": "こころ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card773.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 160234,
+   "minutes": 534,
+   "kanji_pct": 29.7,
+   "non_joyo_pct": 2.7,
+   "sentence_len": 30.9,
+   "app_length": 160241,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "000179",
+   "title": "藪の中",
+   "title_reading": "やぶのなか",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card179.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 8401,
+   "minutes": 28,
+   "kanji_pct": 27.2,
+   "non_joyo_pct": 7.0,
+   "sentence_len": 29.5,
+   "app_length": 8409,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000832",
+   "title": "土佐日記",
+   "title_reading": "とさにっき",
+   "subtitle": "",
+   "ndc": "NDC 915",
+   "orthography": "旧字旧仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000155/card832.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "紀貫之",
+     "romaji": "Kino Tsurayuki",
+     "died": "945"
+    }
+   ],
+   "chars": 11793,
+   "minutes": 39,
+   "kanji_pct": 22.5,
+   "non_joyo_pct": 10.4,
+   "sentence_len": 23.5,
+   "app_length": 11800,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 4
+  },
+  {
+   "id": "052396",
+   "title": "宮本武蔵",
+   "title_reading": "みやもとむさし",
+   "subtitle": "02 地の巻",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001562/card52396.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "吉川英治",
+     "romaji": "Yoshikawa Eiji",
+     "died": "1962-09-07"
+    }
+   ],
+   "chars": 90331,
+   "minutes": 301,
+   "kanji_pct": 29.1,
+   "non_joyo_pct": 6.4,
+   "sentence_len": 23.4,
+   "app_length": 90343,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000752",
+   "title": "坊っちゃん",
+   "title_reading": "ぼっちゃん",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card752.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 88272,
+   "minutes": 294,
+   "kanji_pct": 30.5,
+   "non_joyo_pct": 6.1,
+   "sentence_len": 32.4,
+   "app_length": 88281,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "056642",
+   "title": "陰翳礼讃",
+   "title_reading": "いんえいらいさん",
+   "subtitle": "",
+   "ndc": "NDC 914",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001383/card56642.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "谷崎潤一郎",
+     "romaji": "Tanizaki Jun'ichiro",
+     "died": "1965-07-30"
+    }
+   ],
+   "chars": 30828,
+   "minutes": 103,
+   "kanji_pct": 34.7,
+   "non_joyo_pct": 8.4,
+   "sentence_len": 71.0,
+   "app_length": 30838,
+   "signs": [
+    "kanji",
+    "non_joyo",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "001567",
+   "title": "走れメロス",
+   "title_reading": "はしれメロス",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000035/card1567.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太宰治",
+     "romaji": "Dazai Osamu",
+     "died": "1948-06-13"
+    }
+   ],
+   "chars": 9806,
+   "minutes": 33,
+   "kanji_pct": 29.1,
+   "non_joyo_pct": 4.5,
+   "sentence_len": 20.5,
+   "app_length": 9814,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "000092",
+   "title": "蜘蛛の糸",
+   "title_reading": "くものいと",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card92.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 2868,
+   "minutes": 10,
+   "kanji_pct": 28.6,
+   "non_joyo_pct": 14.3,
+   "sentence_len": 44.1,
+   "app_length": 2877,
+   "signs": [
+    "non_joyo",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000456",
+   "title": "銀河鉄道の夜",
+   "title_reading": "ぎんがてつどうのよる",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000081/card456.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "宮沢賢治",
+     "romaji": "Miyazawa Kenji",
+     "died": "1933-09-21"
+    }
+   ],
+   "chars": 38283,
+   "minutes": 128,
+   "kanji_pct": 18.5,
+   "non_joyo_pct": 5.8,
+   "sentence_len": 33.0,
+   "app_length": 38294,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "001565",
+   "title": "斜陽",
+   "title_reading": "しゃよう",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000035/card1565.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太宰治",
+     "romaji": "Dazai Osamu",
+     "died": "1948-06-13"
+    }
+   ],
+   "chars": 88859,
+   "minutes": 296,
+   "kanji_pct": 24.6,
+   "non_joyo_pct": 3.0,
+   "sentence_len": 31.9,
+   "app_length": 88864,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "001465",
+   "title": "蟹工船",
+   "title_reading": "かにこうせん",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000156/card1465.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "小林多喜二",
+     "romaji": "Kobayashi Takiji",
+     "died": "1933-02-20"
+    }
+   ],
+   "chars": 61001,
+   "minutes": 203,
+   "kanji_pct": 31.1,
+   "non_joyo_pct": 5.2,
+   "sentence_len": 26.7,
+   "app_length": 61022,
+   "signs": [
+    "kanji"
+   ],
+   "level": 2
+  },
+  {
+   "id": "056846",
+   "title": "鍵",
+   "title_reading": "かぎ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001383/card56846.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "谷崎潤一郎",
+     "romaji": "Tanizaki Jun'ichiro",
+     "died": "1965-07-30"
+    }
+   ],
+   "chars": 98173,
+   "minutes": 327,
+   "kanji_pct": 31.0,
+   "non_joyo_pct": 5.4,
+   "sentence_len": 46.1,
+   "app_length": 98490,
+   "signs": [
+    "kanji",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000060",
+   "title": "地獄変",
+   "title_reading": "じごくへん",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字旧仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card60.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 26231,
+   "minutes": 87,
+   "kanji_pct": 32.2,
+   "non_joyo_pct": 7.7,
+   "sentence_len": 50.0,
+   "app_length": 26239,
+   "signs": [
+    "kanji",
+    "non_joyo",
+    "sentence"
+   ],
+   "level": 4
+  },
+  {
+   "id": "000042",
+   "title": "鼻",
+   "title_reading": "はな",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card42.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 5735,
+   "minutes": 19,
+   "kanji_pct": 32.3,
+   "non_joyo_pct": 6.7,
+   "sentence_len": 35.4,
+   "app_length": 5741,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000069",
+   "title": "河童",
+   "title_reading": "かっぱ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card69.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 37089,
+   "minutes": 124,
+   "kanji_pct": 27.0,
+   "non_joyo_pct": 2.7,
+   "sentence_len": 29.7,
+   "app_length": 37117,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "056698",
+   "title": "細雪",
+   "title_reading": "ささめゆき",
+   "subtitle": "01 上巻",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001383/card56698.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "谷崎潤一郎",
+     "romaji": "Tanizaki Jun'ichiro",
+     "died": "1965-07-30"
+    }
+   ],
+   "chars": 150540,
+   "minutes": 502,
+   "kanji_pct": 31.7,
+   "non_joyo_pct": 8.0,
+   "sentence_len": 60.8,
+   "app_length": 150559,
+   "signs": [
+    "kanji",
+    "non_joyo",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000776",
+   "title": "草枕",
+   "title_reading": "くさまくら",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card776.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 84026,
+   "minutes": 280,
+   "kanji_pct": 33.2,
+   "non_joyo_pct": 7.2,
+   "sentence_len": 26.0,
+   "app_length": 84032,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000628",
+   "title": "ごん狐",
+   "title_reading": "ごんぎつね",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000121/card628.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "新美南吉",
+     "romaji": "Niimi Nankichi",
+     "died": "1943-03-22"
+    }
+   ],
+   "chars": 4798,
+   "minutes": 16,
+   "kanji_pct": 17.1,
+   "non_joyo_pct": 3.0,
+   "sentence_len": 27.6,
+   "app_length": 4805,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "043754",
+   "title": "注文の多い料理店",
+   "title_reading": "ちゅうもんのおおいりょうりてん",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000081/card43754.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "宮沢賢治",
+     "romaji": "Miyazawa Kenji",
+     "died": "1933-09-21"
+    }
+   ],
+   "chars": 5399,
+   "minutes": 18,
+   "kanji_pct": 18.6,
+   "non_joyo_pct": 4.6,
+   "sentence_len": 22.4,
+   "app_length": 5411,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "000424",
+   "title": "檸檬",
+   "title_reading": "れもん",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000074/card424.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "梶井基次郎",
+     "romaji": "Kajii Motojiro",
+     "died": "1932-03-24"
+    }
+   ],
+   "chars": 4930,
+   "minutes": 16,
+   "kanji_pct": 29.2,
+   "non_joyo_pct": 6.3,
+   "sentence_len": 36.2,
+   "app_length": 4937,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 2
+  },
+  {
+   "id": "057405",
+   "title": "黒蜥蜴",
+   "title_reading": "くろとかげ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001779/card57405.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "江戸川乱歩",
+     "romaji": "Edogawa Ranpo",
+     "died": "1965-07-28"
+    }
+   ],
+   "chars": 106702,
+   "minutes": 356,
+   "kanji_pct": 25.0,
+   "non_joyo_pct": 3.0,
+   "sentence_len": 30.7,
+   "app_length": 106710,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "000470",
+   "title": "セロ弾きのゴーシュ",
+   "title_reading": "セロひきのゴーシュ",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000081/card470.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "宮沢賢治",
+     "romaji": "Miyazawa Kenji",
+     "died": "1933-09-21"
+    }
+   ],
+   "chars": 11632,
+   "minutes": 39,
+   "kanji_pct": 13.6,
+   "non_joyo_pct": 6.2,
+   "sentence_len": 25.6,
+   "app_length": 11645,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 2
+  },
+  {
+   "id": "001869",
+   "title": "浮雲",
+   "title_reading": "うきぐも",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000006/card1869.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "二葉亭四迷",
+     "romaji": "Futabatei Shimei",
+     "died": "1909-05-10"
+    }
+   ],
+   "chars": 112175,
+   "minutes": 374,
+   "kanji_pct": 35.5,
+   "non_joyo_pct": 8.7,
+   "sentence_len": 41.7,
+   "app_length": 112206,
+   "signs": [
+    "kanji",
+    "non_joyo",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000775",
+   "title": "行人",
+   "title_reading": "こうじん",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card775.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 222030,
+   "minutes": 740,
+   "kanji_pct": 32.1,
+   "non_joyo_pct": 5.2,
+   "sentence_len": 30.7,
+   "app_length": 222036,
+   "signs": [
+    "kanji"
+   ],
+   "level": 2
+  },
+  {
+   "id": "002093",
+   "title": "ドグラ・マグラ",
+   "title_reading": "ドグラ・マグラ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000096/card2093.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夢野久作",
+     "romaji": "Yumeno Kyusaku",
+     "died": "1936-03-11"
+    }
+   ],
+   "chars": 422282,
+   "minutes": 1408,
+   "kanji_pct": 38.2,
+   "non_joyo_pct": 4.6,
+   "sentence_len": 47.1,
+   "app_length": 422300,
+   "signs": [
+    "kanji",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000799",
+   "title": "夢十夜",
+   "title_reading": "ゆめじゅうや",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card799.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 15867,
+   "minutes": 53,
+   "kanji_pct": 33.2,
+   "non_joyo_pct": 8.4,
+   "sentence_len": 23.5,
+   "app_length": 15874,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "056041",
+   "title": "たけくらべ",
+   "title_reading": "たけくらべ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字旧仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000064/card56041.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "樋口一葉",
+     "romaji": "Higuchi Ichiyo",
+     "died": "1896-11-23"
+    }
+   ],
+   "chars": 28618,
+   "minutes": 95,
+   "kanji_pct": 36.2,
+   "non_joyo_pct": 6.3,
+   "sentence_len": 349.0,
+   "app_length": 28627,
+   "signs": [
+    "kanji",
+    "non_joyo",
+    "sentence"
+   ],
+   "level": 4
+  },
+  {
+   "id": "004803",
+   "title": "風立ちぬ",
+   "title_reading": "かぜたちぬ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001030/card4803.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "堀辰雄",
+     "romaji": "Hori Tatsuo",
+     "died": "1953-05-28"
+    }
+   ],
+   "chars": 54419,
+   "minutes": 181,
+   "kanji_pct": 26.4,
+   "non_joyo_pct": 4.4,
+   "sentence_len": 45.0,
+   "app_length": 54438,
+   "signs": [
+    "sentence"
+   ],
+   "level": 2
+  },
+  {
+   "id": "002577",
+   "title": "怪談牡丹灯籠",
+   "title_reading": "かいだんぼたんどうろう",
+   "subtitle": "04 怪談牡丹灯籠",
+   "ndc": "NDC 779 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000989/card2577.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "三遊亭円朝",
+     "romaji": "San'yutei Encho",
+     "died": "1900-08-11"
+    },
+    {
+     "role": "校訂者",
+     "name": "鈴木行三",
+     "romaji": "Suzuki Kozo",
+     "died": "1962-02-03"
+    }
+   ],
+   "chars": 121174,
+   "minutes": 404,
+   "kanji_pct": 37.4,
+   "non_joyo_pct": 8.6,
+   "sentence_len": 62.8,
+   "app_length": 121200,
+   "signs": [
+    "kanji",
+    "non_joyo",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "050659",
+   "title": "長崎の鐘",
+   "title_reading": "ながさきのかね",
+   "subtitle": "",
+   "ndc": "NDC 916",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000924/card50659.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "永井隆",
+     "romaji": "Nagai Takashi",
+     "died": "1951-05-01"
+    }
+   ],
+   "chars": 64851,
+   "minutes": 216,
+   "kanji_pct": 35.0,
+   "non_joyo_pct": 2.6,
+   "sentence_len": 31.8,
+   "app_length": 64858,
+   "signs": [
+    "kanji"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000791",
+   "title": "野分",
+   "title_reading": "のわき",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card791.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 93144,
+   "minutes": 310,
+   "kanji_pct": 32.3,
+   "non_joyo_pct": 6.2,
+   "sentence_len": 23.9,
+   "app_length": 93152,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "056771",
+   "title": "瘋癲老人日記",
+   "title_reading": "ふうてんろうじんにっき",
+   "subtitle": "",
+   "ndc": "NDC 915",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001383/card56771.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "谷崎潤一郎",
+     "romaji": "Tanizaki Jun'ichiro",
+     "died": "1965-07-30"
+    }
+   ],
+   "chars": 98350,
+   "minutes": 328,
+   "kanji_pct": 34.0,
+   "non_joyo_pct": 8.2,
+   "sentence_len": 31.3,
+   "app_length": 98362,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000769",
+   "title": "薤露行",
+   "title_reading": "かいろこう",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card769.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 19804,
+   "minutes": 66,
+   "kanji_pct": 33.4,
+   "non_joyo_pct": 8.3,
+   "sentence_len": 31.9,
+   "app_length": 19811,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000637",
+   "title": "手袋を買いに",
+   "title_reading": "てぶくろをかいに",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000121/card637.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "新美南吉",
+     "romaji": "Niimi Nankichi",
+     "died": "1943-03-22"
+    }
+   ],
+   "chars": 3493,
+   "minutes": 12,
+   "kanji_pct": 24.2,
+   "non_joyo_pct": 9.4,
+   "sentence_len": 34.9,
+   "app_length": 3503,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000794",
+   "title": "三四郎",
+   "title_reading": "さんしろう",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card794.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 168973,
+   "minutes": 563,
+   "kanji_pct": 28.8,
+   "non_joyo_pct": 2.2,
+   "sentence_len": 24.2,
+   "app_length": 168980,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "056648",
+   "title": "人間椅子",
+   "title_reading": "にんげんいす",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001779/card56648.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "江戸川乱歩",
+     "romaji": "Edogawa Ranpo",
+     "died": "1965-07-28"
+    }
+   ],
+   "chars": 14834,
+   "minutes": 49,
+   "kanji_pct": 32.7,
+   "non_joyo_pct": 3.7,
+   "sentence_len": 50.6,
+   "app_length": 14843,
+   "signs": [
+    "kanji",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "058093",
+   "title": "痴人の愛",
+   "title_reading": "ちじんのあい",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001383/card58093.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "谷崎潤一郎",
+     "romaji": "Tanizaki Jun'ichiro",
+     "died": "1965-07-30"
+    }
+   ],
+   "chars": 179037,
+   "minutes": 597,
+   "kanji_pct": 27.7,
+   "non_joyo_pct": 7.3,
+   "sentence_len": 39.8,
+   "app_length": 179054,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000522",
+   "title": "金色夜叉",
+   "title_reading": "こんじきやしゃ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字旧仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000091/card522.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "尾崎紅葉",
+     "romaji": "Ozaki Koyo",
+     "died": "1903-10-30"
+    }
+   ],
+   "chars": 250556,
+   "minutes": 835,
+   "kanji_pct": 36.9,
+   "non_joyo_pct": 8.2,
+   "sentence_len": 34.3,
+   "app_length": 250594,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 4
+  },
+  {
+   "id": "000055",
+   "title": "芋粥",
+   "title_reading": "いもがゆ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字旧仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card55.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 14508,
+   "minutes": 48,
+   "kanji_pct": 36.1,
+   "non_joyo_pct": 10.5,
+   "sentence_len": 36.0,
+   "app_length": 14515,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 4
+  },
+  {
+   "id": "001502",
+   "title": "破戒",
+   "title_reading": "はかい",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字旧仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000158/card1502.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "島崎藤村",
+     "romaji": "Shimazaki Toson",
+     "died": "1943-08-22"
+    }
+   ],
+   "chars": 201296,
+   "minutes": 671,
+   "kanji_pct": 41.4,
+   "non_joyo_pct": 9.3,
+   "sentence_len": 30.9,
+   "app_length": 201302,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 4
+  },
+  {
+   "id": "056143",
+   "title": "それから",
+   "title_reading": "それから",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card56143.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 172073,
+   "minutes": 574,
+   "kanji_pct": 38.4,
+   "non_joyo_pct": 5.8,
+   "sentence_len": 28.5,
+   "app_length": 172081,
+   "signs": [
+    "kanji"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000761",
+   "title": "虞美人草",
+   "title_reading": "ぐびじんそう",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card761.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 197423,
+   "minutes": 658,
+   "kanji_pct": 34.5,
+   "non_joyo_pct": 7.0,
+   "sentence_len": 21.7,
+   "app_length": 197431,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000758",
+   "title": "永日小品",
+   "title_reading": "えいじつしょうひん",
+   "subtitle": "",
+   "ndc": "NDC 914",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card758.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 49761,
+   "minutes": 166,
+   "kanji_pct": 33.7,
+   "non_joyo_pct": 6.7,
+   "sentence_len": 30.4,
+   "app_length": 49769,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000624",
+   "title": "山月記",
+   "title_reading": "さんげつき",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000119/card624.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "中島敦",
+     "romaji": "Nakajima Atsushi",
+     "died": "1942-12-04"
+    }
+   ],
+   "chars": 5780,
+   "minutes": 19,
+   "kanji_pct": 37.8,
+   "non_joyo_pct": 10.0,
+   "sentence_len": 31.4,
+   "app_length": 5786,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "046605",
+   "title": "やまなし",
+   "title_reading": "やまなし",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000081/card46605.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "宮沢賢治",
+     "romaji": "Miyazawa Kenji",
+     "died": "1933-09-21"
+    }
+   ],
+   "chars": 2592,
+   "minutes": 9,
+   "kanji_pct": 20.7,
+   "non_joyo_pct": 7.6,
+   "sentence_len": 22.7,
+   "app_length": 2600,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 2
+  },
+  {
+   "id": "047061",
+   "title": "学問のすすめ",
+   "title_reading": "がくもんのすすめ",
+   "subtitle": "",
+   "ndc": "NDC 370",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000296/card47061.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "福沢諭吉",
+     "romaji": "Fukuzawa Yukichi",
+     "died": "1901-02-03"
+    }
+   ],
+   "chars": 86792,
+   "minutes": 289,
+   "kanji_pct": 35.3,
+   "non_joyo_pct": 3.0,
+   "sentence_len": 54.3,
+   "app_length": 86802,
+   "signs": [
+    "kanji",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000277",
+   "title": "駈込み訴え",
+   "title_reading": "かけこみうったえ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000035/card277.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太宰治",
+     "romaji": "Dazai Osamu",
+     "died": "1948-06-13"
+    }
+   ],
+   "chars": 13477,
+   "minutes": 45,
+   "kanji_pct": 25.5,
+   "non_joyo_pct": 4.8,
+   "sentence_len": 30.1,
+   "app_length": 13485,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "058126",
+   "title": "舞姫",
+   "title_reading": "まいひめ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000129/card58126.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "森鴎外",
+     "romaji": "Mori Ogai",
+     "died": "1922-07-09"
+    }
+   ],
+   "chars": 16130,
+   "minutes": 54,
+   "kanji_pct": 30.1,
+   "non_joyo_pct": 6.2,
+   "sentence_len": 47.3,
+   "app_length": 16135,
+   "signs": [
+    "kanji",
+    "non_joyo",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000473",
+   "title": "よだかの星",
+   "title_reading": "よだかのほし",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000081/card473.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "宮沢賢治",
+     "romaji": "Miyazawa Kenji",
+     "died": "1933-09-21"
+    }
+   ],
+   "chars": 5159,
+   "minutes": 17,
+   "kanji_pct": 16.5,
+   "non_joyo_pct": 5.4,
+   "sentence_len": 24.9,
+   "app_length": 5168,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "000427",
+   "title": "桜の樹の下には",
+   "title_reading": "さくらのきのしたには",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000074/card427.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "梶井基次郎",
+     "romaji": "Kajii Motojiro",
+     "died": "1932-03-24"
+    }
+   ],
+   "chars": 1730,
+   "minutes": 6,
+   "kanji_pct": 27.6,
+   "non_joyo_pct": 7.9,
+   "sentence_len": 33.3,
+   "app_length": 1742,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000462",
+   "title": "風の又三郎",
+   "title_reading": "かぜのまたさぶろう",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000081/card462.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "宮沢賢治",
+     "romaji": "Miyazawa Kenji",
+     "died": "1933-09-21"
+    }
+   ],
+   "chars": 30007,
+   "minutes": 100,
+   "kanji_pct": 20.3,
+   "non_joyo_pct": 3.7,
+   "sentence_len": 25.8,
+   "app_length": 30016,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "045245",
+   "title": "高瀬舟",
+   "title_reading": "たかせぶね",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000129/card45245.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "森鴎外",
+     "romaji": "Mori Ogai",
+     "died": "1922-07-09"
+    }
+   ],
+   "chars": 8723,
+   "minutes": 29,
+   "kanji_pct": 24.7,
+   "non_joyo_pct": 2.8,
+   "sentence_len": 41.3,
+   "app_length": 8729,
+   "signs": [
+    "sentence"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000275",
+   "title": "女生徒",
+   "title_reading": "じょせいと",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000035/card275.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太宰治",
+     "romaji": "Dazai Osamu",
+     "died": "1948-06-13"
+    }
+   ],
+   "chars": 31090,
+   "minutes": 104,
+   "kanji_pct": 22.9,
+   "non_joyo_pct": 3.8,
+   "sentence_len": 32.9,
+   "app_length": 31096,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "052504",
+   "title": "遠野物語",
+   "title_reading": "とおのものがたり",
+   "subtitle": "",
+   "ndc": "NDC 382",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001566/card52504.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "柳田国男",
+     "romaji": "Yanagita Kunio",
+     "died": "1962-08-08"
+    }
+   ],
+   "chars": 37520,
+   "minutes": 125,
+   "kanji_pct": 35.7,
+   "non_joyo_pct": 5.8,
+   "sentence_len": 32.6,
+   "app_length": 37551,
+   "signs": [
+    "kanji"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000466",
+   "title": "オツベルと象",
+   "title_reading": "オツベルとぞう",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000081/card466.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "宮沢賢治",
+     "romaji": "Miyazawa Kenji",
+     "died": "1933-09-21"
+    }
+   ],
+   "chars": 5645,
+   "minutes": 19,
+   "kanji_pct": 19.6,
+   "non_joyo_pct": 6.7,
+   "sentence_len": 23.5,
+   "app_length": 5655,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000228",
+   "title": "セメント樽の中の手紙",
+   "title_reading": "セメントだるのなかのてがみ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000031/card228.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "葉山嘉樹",
+     "romaji": "Hayama Yoshiki",
+     "died": "1945-10-18"
+    }
+   ],
+   "chars": 2506,
+   "minutes": 8,
+   "kanji_pct": 29.4,
+   "non_joyo_pct": 4.9,
+   "sentence_len": 28.8,
+   "app_length": 2520,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "018376",
+   "title": "桃太郎",
+   "title_reading": "ももたろう",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000329/card18376.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "楠山正雄",
+     "romaji": "Kusuyama Masao",
+     "died": "1950-11-26"
+    }
+   ],
+   "chars": 5358,
+   "minutes": 18,
+   "kanji_pct": 18.3,
+   "non_joyo_pct": 0.2,
+   "sentence_len": 26.4,
+   "app_length": 5365,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "043016",
+   "title": "トロッコ",
+   "title_reading": "トロッコ",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card43016.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 4324,
+   "minutes": 14,
+   "kanji_pct": 34.8,
+   "non_joyo_pct": 5.7,
+   "sentence_len": 31.1,
+   "app_length": 4333,
+   "signs": [
+    "kanji"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000100",
+   "title": "桃太郎",
+   "title_reading": "ももたろう",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card100.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 4389,
+   "minutes": 15,
+   "kanji_pct": 36.4,
+   "non_joyo_pct": 7.8,
+   "sentence_len": 30.5,
+   "app_length": 4397,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "042618",
+   "title": "桜の森の満開の下",
+   "title_reading": "さくらのもりのまんかいのした",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001095/card42618.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "坂口安吾",
+     "romaji": "Sakaguchi Ango",
+     "died": "1955-02-17"
+    }
+   ],
+   "chars": 16609,
+   "minutes": 55,
+   "kanji_pct": 24.9,
+   "non_joyo_pct": 3.8,
+   "sentence_len": 26.2,
+   "app_length": 16621,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "000935",
+   "title": "少女地獄",
+   "title_reading": "しょうじょじごく",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000096/card935.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夢野久作",
+     "romaji": "Yumeno Kyusaku",
+     "died": "1936-03-11"
+    }
+   ],
+   "chars": 104369,
+   "minutes": 348,
+   "kanji_pct": 34.7,
+   "non_joyo_pct": 3.8,
+   "sentence_len": 37.6,
+   "app_length": 104377,
+   "signs": [
+    "kanji"
+   ],
+   "level": 2
+  },
+  {
+   "id": "042620",
+   "title": "堕落論",
+   "title_reading": "だらくろん",
+   "subtitle": "",
+   "ndc": "NDC 914",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001095/card42620.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "坂口安吾",
+     "romaji": "Sakaguchi Ango",
+     "died": "1955-02-17"
+    }
+   ],
+   "chars": 7576,
+   "minutes": 25,
+   "kanji_pct": 37.9,
+   "non_joyo_pct": 3.2,
+   "sentence_len": 49.5,
+   "app_length": 7583,
+   "signs": [
+    "kanji",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "002381",
+   "title": "瓶詰地獄",
+   "title_reading": "びんづめじごく",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000096/card2381.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夢野久作",
+     "romaji": "Yumeno Kyusaku",
+     "died": "1936-03-11"
+    }
+   ],
+   "chars": 6670,
+   "minutes": 22,
+   "kanji_pct": 29.9,
+   "non_joyo_pct": 5.3,
+   "sentence_len": 40.4,
+   "app_length": 6679,
+   "signs": [
+    "sentence"
+   ],
+   "level": 2
+  },
+  {
+   "id": "057228",
+   "title": "怪人二十面相",
+   "title_reading": "かいじんにじゅうめんそう",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001779/card57228.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "江戸川乱歩",
+     "romaji": "Edogawa Ranpo",
+     "died": "1965-07-28"
+    }
+   ],
+   "chars": 108587,
+   "minutes": 362,
+   "kanji_pct": 19.9,
+   "non_joyo_pct": 2.1,
+   "sentence_len": 33.0,
+   "app_length": 108598,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "056866",
+   "title": "春琴抄",
+   "title_reading": "しゅんきんしょう",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001383/card56866.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "谷崎潤一郎",
+     "romaji": "Tanizaki Jun'ichiro",
+     "died": "1965-07-30"
+    }
+   ],
+   "chars": 46206,
+   "minutes": 154,
+   "kanji_pct": 35.5,
+   "non_joyo_pct": 6.5,
+   "sentence_len": 155.1,
+   "app_length": 46214,
+   "signs": [
+    "kanji",
+    "non_joyo",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "043015",
+   "title": "杜子春",
+   "title_reading": "とししゅん",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card43015.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 9078,
+   "minutes": 30,
+   "kanji_pct": 33.0,
+   "non_joyo_pct": 8.6,
+   "sentence_len": 35.5,
+   "app_length": 9086,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "043873",
+   "title": "戦争責任者の問題",
+   "title_reading": "せんそうせきにんしゃのもんだい",
+   "subtitle": "",
+   "ndc": "NDC 914",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000231/card43873.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "伊丹万作",
+     "romaji": "Itami Mansaku",
+     "died": "1946-09-21"
+    }
+   ],
+   "chars": 7010,
+   "minutes": 23,
+   "kanji_pct": 29.9,
+   "non_joyo_pct": 0.9,
+   "sentence_len": 57.5,
+   "app_length": 7022,
+   "signs": [
+    "sentence"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000270",
+   "title": "富嶽百景",
+   "title_reading": "ふがくひゃっけい",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字旧仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000035/card270.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太宰治",
+     "romaji": "Dazai Osamu",
+     "died": "1948-06-13"
+    }
+   ],
+   "chars": 14962,
+   "minutes": 50,
+   "kanji_pct": 28.5,
+   "non_joyo_pct": 3.1,
+   "sentence_len": 31.9,
+   "app_length": 14969,
+   "signs": [],
+   "level": 4
+  },
+  {
+   "id": "056650",
+   "title": "Ｄ坂の殺人事件",
+   "title_reading": "ディーざかのさつじんじけん",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001779/card56650.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "江戸川乱歩",
+     "romaji": "Edogawa Ranpo",
+     "died": "1965-07-28"
+    }
+   ],
+   "chars": 21987,
+   "minutes": 73,
+   "kanji_pct": 34.1,
+   "non_joyo_pct": 4.2,
+   "sentence_len": 37.7,
+   "app_length": 21999,
+   "signs": [
+    "kanji"
+   ],
+   "level": 2
+  },
+  {
+   "id": "001317",
+   "title": "黒死館殺人事件",
+   "title_reading": "こくしかんさつじんじけん",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000125/card1317.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "小栗虫太郎",
+     "romaji": "Oguri Mushitaro",
+     "died": "1946-02-10"
+    }
+   ],
+   "chars": 294865,
+   "minutes": 983,
+   "kanji_pct": 34.4,
+   "non_joyo_pct": 6.7,
+   "sentence_len": 46.4,
+   "app_length": 294928,
+   "signs": [
+    "kanji",
+    "non_joyo",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000019",
+   "title": "或阿呆の一生",
+   "title_reading": "あるあほうのいっしょう",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字旧仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card19.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 12213,
+   "minutes": 41,
+   "kanji_pct": 37.4,
+   "non_joyo_pct": 6.4,
+   "sentence_len": 23.8,
+   "app_length": 12224,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 4
+  },
+  {
+   "id": "000772",
+   "title": "私の個人主義",
+   "title_reading": "わたしのこじんしゅぎ",
+   "subtitle": "",
+   "ndc": "NDC 914",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000148/card772.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "夏目漱石",
+     "romaji": "Natsume Soseki",
+     "died": "1916-12-09"
+    }
+   ],
+   "chars": 23394,
+   "minutes": 78,
+   "kanji_pct": 29.1,
+   "non_joyo_pct": 3.2,
+   "sentence_len": 53.7,
+   "app_length": 23404,
+   "signs": [
+    "sentence"
+   ],
+   "level": 2
+  },
+  {
+   "id": "043017",
+   "title": "蜜柑",
+   "title_reading": "みかん",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card43017.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 3151,
+   "minutes": 11,
+   "kanji_pct": 35.9,
+   "non_joyo_pct": 7.7,
+   "sentence_len": 54.3,
+   "app_length": 3158,
+   "signs": [
+    "kanji",
+    "non_joyo",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "001504",
+   "title": "夜明け前",
+   "title_reading": "よあけまえ",
+   "subtitle": "01 第一部上",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000158/card1504.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "島崎藤村",
+     "romaji": "Shimazaki Toson",
+     "died": "1943-08-22"
+    }
+   ],
+   "chars": 204501,
+   "minutes": 682,
+   "kanji_pct": 36.9,
+   "non_joyo_pct": 3.2,
+   "sentence_len": 36.6,
+   "app_length": 204513,
+   "signs": [
+    "kanji"
+   ],
+   "level": 2
+  },
+  {
+   "id": "002253",
+   "title": "ヴィヨンの妻",
+   "title_reading": "ヴィヨンのつま",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000035/card2253.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太宰治",
+     "romaji": "Dazai Osamu",
+     "died": "1948-06-13"
+    }
+   ],
+   "chars": 20276,
+   "minutes": 68,
+   "kanji_pct": 23.4,
+   "non_joyo_pct": 2.5,
+   "sentence_len": 42.7,
+   "app_length": 20285,
+   "signs": [
+    "sentence"
+   ],
+   "level": 2
+  },
+  {
+   "id": "001924",
+   "title": "グスコーブドリの伝記",
+   "title_reading": "グスコーブドリのでんき",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000081/card1924.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "宮沢賢治",
+     "romaji": "Miyazawa Kenji",
+     "died": "1933-09-21"
+    }
+   ],
+   "chars": 25166,
+   "minutes": 84,
+   "kanji_pct": 19.2,
+   "non_joyo_pct": 1.7,
+   "sentence_len": 33.7,
+   "app_length": 25180,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "052410",
+   "title": "三国志",
+   "title_reading": "さんごくし",
+   "subtitle": "02 桃園の巻",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001562/card52410.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "吉川英治",
+     "romaji": "Yoshikawa Eiji",
+     "died": "1962-09-07"
+    }
+   ],
+   "chars": 151970,
+   "minutes": 507,
+   "kanji_pct": 32.6,
+   "non_joyo_pct": 7.8,
+   "sentence_len": 25.0,
+   "app_length": 151986,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "001669",
+   "title": "蒲団",
+   "title_reading": "ふとん",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000214/card1669.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "田山花袋",
+     "romaji": "Tayama Katai",
+     "died": "1930-05-13"
+    }
+   ],
+   "chars": 44583,
+   "minutes": 149,
+   "kanji_pct": 37.9,
+   "non_joyo_pct": 4.2,
+   "sentence_len": 31.8,
+   "app_length": 44595,
+   "signs": [
+    "kanji"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000360",
+   "title": "外科室",
+   "title_reading": "げかしつ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000050/card360.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "泉鏡花",
+     "romaji": "Izumi Kyoka",
+     "died": "1939-09-07"
+    }
+   ],
+   "chars": 7252,
+   "minutes": 24,
+   "kanji_pct": 29.3,
+   "non_joyo_pct": 7.1,
+   "sentence_len": 27.5,
+   "app_length": 7258,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 2
+  },
+  {
+   "id": "056641",
+   "title": "刺青",
+   "title_reading": "しせい",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001383/card56641.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "谷崎潤一郎",
+     "romaji": "Tanizaki Jun'ichiro",
+     "died": "1965-07-30"
+    }
+   ],
+   "chars": 5637,
+   "minutes": 19,
+   "kanji_pct": 38.9,
+   "non_joyo_pct": 9.8,
+   "sentence_len": 35.9,
+   "app_length": 5645,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "002288",
+   "title": "葉",
+   "title_reading": "は",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000035/card2288.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太宰治",
+     "romaji": "Dazai Osamu",
+     "died": "1948-06-13"
+    }
+   ],
+   "chars": 9476,
+   "minutes": 32,
+   "kanji_pct": 25.8,
+   "non_joyo_pct": 5.4,
+   "sentence_len": 29.2,
+   "app_length": 9480,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "054372",
+   "title": "赤い蝋燭と人魚",
+   "title_reading": "あかいろうそくとにんぎょ",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001475/card54372.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "小川未明",
+     "romaji": "Ogawa Mimei",
+     "died": "1961-05-11"
+    }
+   ],
+   "chars": 6513,
+   "minutes": 22,
+   "kanji_pct": 27.2,
+   "non_joyo_pct": 8.8,
+   "sentence_len": 36.8,
+   "app_length": 6524,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000014",
+   "title": "あばばばば",
+   "title_reading": "あばばばば",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字旧仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000879/card14.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "芥川竜之介",
+     "romaji": "Akutagawa Ryunosuke",
+     "died": "1927-07-24"
+    }
+   ],
+   "chars": 6197,
+   "minutes": 21,
+   "kanji_pct": 33.3,
+   "non_joyo_pct": 8.0,
+   "sentence_len": 24.8,
+   "app_length": 6207,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 4
+  },
+  {
+   "id": "000496",
+   "title": "恩讐の彼方に",
+   "title_reading": "おんしゅうのかなたに",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000083/card496.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "菊池寛",
+     "romaji": "Kikuchi Kan",
+     "died": "1948-03-06"
+    }
+   ],
+   "chars": 22632,
+   "minutes": 75,
+   "kanji_pct": 36.3,
+   "non_joyo_pct": 5.6,
+   "sentence_len": 37.8,
+   "app_length": 22641,
+   "signs": [
+    "kanji"
+   ],
+   "level": 2
+  },
+  {
+   "id": "000695",
+   "title": "ヰタ・セクスアリス",
+   "title_reading": "ウィタ・セクスアリス",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000129/card695.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "森鴎外",
+     "romaji": "Mori Ogai",
+     "died": "1922-07-09"
+    }
+   ],
+   "chars": 57750,
+   "minutes": 192,
+   "kanji_pct": 34.3,
+   "non_joyo_pct": 6.5,
+   "sentence_len": 25.4,
+   "app_length": 57762,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000621",
+   "title": "名人伝",
+   "title_reading": "めいじんでん",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000119/card621.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "中島敦",
+     "romaji": "Nakajima Atsushi",
+     "died": "1942-12-04"
+    }
+   ],
+   "chars": 5714,
+   "minutes": 19,
+   "kanji_pct": 38.0,
+   "non_joyo_pct": 9.9,
+   "sentence_len": 35.3,
+   "app_length": 5720,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  },
+  {
+   "id": "000307",
+   "title": "お伽草紙",
+   "title_reading": "おとぎぞうし",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字旧仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000035/card307.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太宰治",
+     "romaji": "Dazai Osamu",
+     "died": "1948-06-13"
+    }
+   ],
+   "chars": 70795,
+   "minutes": 236,
+   "kanji_pct": 25.7,
+   "non_joyo_pct": 7.1,
+   "sentence_len": 28.6,
+   "app_length": 70802,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 4
+  },
+  {
+   "id": "043752",
+   "title": "どんぐりと山猫",
+   "title_reading": "どんぐりとやまねこ",
+   "subtitle": "",
+   "ndc": "NDC K913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000081/card43752.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "宮沢賢治",
+     "romaji": "Miyazawa Kenji",
+     "died": "1933-09-21"
+    }
+   ],
+   "chars": 6269,
+   "minutes": 21,
+   "kanji_pct": 14.1,
+   "non_joyo_pct": 3.5,
+   "sentence_len": 25.3,
+   "app_length": 6280,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "056645",
+   "title": "押絵と旅する男",
+   "title_reading": "おしえとたびするおとこ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001779/card56645.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "江戸川乱歩",
+     "romaji": "Edogawa Ranpo",
+     "died": "1965-07-28"
+    }
+   ],
+   "chars": 17334,
+   "minutes": 58,
+   "kanji_pct": 32.2,
+   "non_joyo_pct": 4.6,
+   "sentence_len": 53.7,
+   "app_length": 17346,
+   "signs": [
+    "kanji",
+    "sentence"
+   ],
+   "level": 3
+  },
+  {
+   "id": "042376",
+   "title": "葉桜と魔笛",
+   "title_reading": "はざくらとまてき",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000035/card42376.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太宰治",
+     "romaji": "Dazai Osamu",
+     "died": "1948-06-13"
+    }
+   ],
+   "chars": 6117,
+   "minutes": 20,
+   "kanji_pct": 23.1,
+   "non_joyo_pct": 1.8,
+   "sentence_len": 38.2,
+   "app_length": 6125,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "000258",
+   "title": "グッド・バイ",
+   "title_reading": "グッド・バイ",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000035/card258.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太宰治",
+     "romaji": "Dazai Osamu",
+     "died": "1948-06-13"
+    }
+   ],
+   "chars": 14642,
+   "minutes": 49,
+   "kanji_pct": 25.6,
+   "non_joyo_pct": 1.4,
+   "sentence_len": 23.2,
+   "app_length": 14651,
+   "signs": [],
+   "level": 1
+  },
+  {
+   "id": "043037",
+   "title": "あたらしい憲法のはなし",
+   "title_reading": "あたらしいけんぽうのはなし",
+   "subtitle": "",
+   "ndc": "NDC 323",
+   "orthography": "旧字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001128/card43037.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "文部省",
+     "romaji": "Monbusho",
+     "died": ""
+    }
+   ],
+   "chars": 20728,
+   "minutes": 69,
+   "kanji_pct": 23.7,
+   "non_joyo_pct": 11.8,
+   "sentence_len": 38.7,
+   "app_length": 20742,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 4
+  },
+  {
+   "id": "002285",
+   "title": "トカトントン",
+   "title_reading": "トカトントン",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000035/card2285.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太宰治",
+     "romaji": "Dazai Osamu",
+     "died": "1948-06-13"
+    }
+   ],
+   "chars": 12734,
+   "minutes": 42,
+   "kanji_pct": 27.7,
+   "non_joyo_pct": 2.7,
+   "sentence_len": 49.4,
+   "app_length": 12743,
+   "signs": [
+    "sentence"
+   ],
+   "level": 2
+  },
+  {
+   "id": "051732",
+   "title": "古事記",
+   "title_reading": "こじき",
+   "subtitle": "03 現代語訳　古事記",
+   "ndc": "NDC 210",
+   "orthography": "旧字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/001518/card51732.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "太安万侶",
+     "romaji": "Oono Yasumaro",
+     "died": "723-08-15"
+    },
+    {
+     "role": "翻訳者",
+     "name": "武田祐吉",
+     "romaji": "Takeda Yukichi",
+     "died": "1958-03-29"
+    },
+    {
+     "role": "著者",
+     "name": "稗田阿礼",
+     "romaji": "Hieda Are",
+     "died": ""
+    }
+   ],
+   "chars": 95535,
+   "minutes": 318,
+   "kanji_pct": 29.5,
+   "non_joyo_pct": 12.5,
+   "sentence_len": 37.1,
+   "app_length": 95561,
+   "signs": [
+    "non_joyo"
+   ],
+   "level": 4
+  },
+  {
+   "id": "000689",
+   "title": "山椒大夫",
+   "title_reading": "さんしょうだゆう",
+   "subtitle": "",
+   "ndc": "NDC 913",
+   "orthography": "新字新仮名",
+   "card_url": "https://www.aozora.gr.jp/cards/000129/card689.html",
+   "people": [
+    {
+     "role": "著者",
+     "name": "森鴎外",
+     "romaji": "Mori Ogai",
+     "died": "1922-07-09"
+    }
+   ],
+   "chars": 21948,
+   "minutes": 73,
+   "kanji_pct": 31.1,
+   "non_joyo_pct": 7.3,
+   "sentence_len": 28.2,
+   "app_length": 21955,
+   "signs": [
+    "kanji",
+    "non_joyo"
+   ],
+   "level": 3
+  }
+ ]
+}
